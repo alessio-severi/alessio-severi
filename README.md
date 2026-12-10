@@ -14,7 +14,8 @@ Working with Java, Python, C and C#, with additional experience in PHP (plus HTM
 
 ## Selected work
 - [Weather Station](https://github.com/alessio-severi/weather-station) — macOS desktop application for weather forecasts and conditions, with charts, unit conversion and a dynamic 3D view
-- [Push Swap](https://github.com/alessio-severi/push_swap) - Two-stack sorting program (push_swap) in C — four strategies (O(n²), O(n√n), O(n log n), adaptive)
+- [A-Maze-ing](https://github.com/alessio-severi/A-Maze-ing) — Maze application for the terminal in Python with three standalone packages: graphics to draw static and animated figures in the terminal, graphics_utils, and mazegen to generate and solve mazes
+- [Push Swap](https://github.com/alessio-severi/push_swap) — Two-stack sorting program (push_swap) in C — four strategies (O(n²), O(n√n), O(n log n), adaptive)
 - More projects and technical articles: [chorax.it/codice-e-creativita](https://chorax.it/codice-e-creativita/)
 - GitHub repositories: [github.com/alessio-severi?tab=repositories](https://github.com/alessio-severi?tab=repositories)
 
