@@ -6,9 +6,9 @@ I am the creator of [ChoraX](https://chorax.it/), a personal project where I pub
 
 ## Languages and tools
 
-<img src="https://skillicons.dev/icons?i=java,py,c,cs,php,html,css,mysql,latex,angular" alt="Java, Python, C, C#, PHP, HTML, CSS, MySQL, LaTeX, Angular">
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,py,c,cs,php,html,css,mysql,latex,angular" alt="Java, Python, C, C#, PHP, HTML, CSS, MySQL, LaTeX, Angular"></a>
 
-<img src="https://skillicons.dev/icons?i=vscode,visualstudio,vim,eclipse,maven,docker,git,github" alt="Visual Studio Code, Visual Studio, Vim, Eclipse, Maven, Docker, Git, GitHub">
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=vscode,visualstudio,vim,eclipse,maven,docker,git,github" alt="Visual Studio Code, Visual Studio, Vim, Eclipse, Maven, Docker, Git, GitHub"></a>
 
 - **Languages:** Java | Python | C | C# | PHP | HTML | CSS | SQL (MySQL) | LaTeX
 - **Frameworks and technologies:** Angular | JavaFX | WPF | Jakarta Servlet | JSP
