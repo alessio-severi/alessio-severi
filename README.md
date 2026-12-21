@@ -4,7 +4,15 @@ Software developer focused on logic, algorithms, data structures and technical p
 
 I am the creator of [ChoraX](https://chorax.it/), a personal project where I publish software work and technical content centered on code, logic and computational thinking.
 
-Working with Java, Python, C and C#, with additional experience in PHP (plus HTML/CSS for markup and styling) and MySQL. My main interests include desktop software, algorithmic design, structured programming and projects with a strong logical core.
+## Languages and tools
+
+<img src="https://skillicons.dev/icons?i=java,py,c,cs,php,html,css,mysql,latex,angular" alt="Java, Python, C, C#, PHP, HTML, CSS, MySQL, LaTeX, Angular">
+
+<img src="https://skillicons.dev/icons?i=vscode,visualstudio,vim,eclipse,maven,git,github" alt="Visual Studio Code, Visual Studio, Vim, Eclipse, Maven, Git, GitHub">
+
+- **Languages:** Java | Python | C | C# | PHP | HTML | CSS | SQL (MySQL) | LaTeX
+- **Frameworks and technologies:** Angular | JavaFX | WPF | Jakarta Servlet | JSP
+- **Tools:** Visual Studio Code | Visual Studio | Vim | Eclipse | Maven | Apache Tomcat | Git | GitHub
 
 ## What I build
 - Logic-driven software projects
@@ -20,4 +28,4 @@ Working with Java, Python, C and C#, with additional experience in PHP (plus HTM
 - GitHub repositories: [github.com/alessio-severi?tab=repositories](https://github.com/alessio-severi?tab=repositories)
 
 ## Professional direction
-I am particularly interested in software projects where programming is used to build logic, model systems and solve non-trivial problems.
+My main interests include desktop software, algorithmic design, structured programming and projects with a strong logical core. I am particularly interested in software projects where programming is used to build logic, model systems and solve non-trivial problems.
