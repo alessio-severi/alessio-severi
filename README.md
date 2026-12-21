@@ -6,13 +6,13 @@ I am the creator of [ChoraX](https://chorax.it/), a personal project where I pub
 
 ## Languages and tools
 
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,py,c,cs,php,html,css,mysql,latex,angular" alt="Java, Python, C, C#, PHP, HTML, CSS, MySQL, LaTeX, Angular"></a>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,py,c,cs,php,html,css,mysql,bash,md,latex,angular" alt="Java, Python, C, C#, PHP, HTML, CSS, MySQL, Bash, Markdown, LaTeX, Angular"></a>
 
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=vscode,visualstudio,vim,eclipse,maven,docker,git,github" alt="Visual Studio Code, Visual Studio, Vim, Eclipse, Maven, Docker, Git, GitHub"></a>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=vscode,visualstudio,vim,eclipse,maven,docker,linux,wordpress,git,github" alt="Visual Studio Code, Visual Studio, Vim, Eclipse, Maven, Docker, Linux, WordPress, Git, GitHub"></a>
 
-- **Languages:** Java | Python | C | C# | PHP | HTML | CSS | SQL (MySQL) | LaTeX
+- **Languages:** Java | Python | C | C# | PHP | HTML | CSS | SQL (MySQL) | Bash | Markdown | LaTeX
 - **Frameworks and technologies:** Angular | JavaFX | WPF | Jakarta Servlet | JSP
-- **Tools:** Visual Studio Code | Visual Studio | Vim | Eclipse | Maven | Apache Tomcat | Docker | Git | GitHub
+- **Tools and platforms:** Visual Studio Code | Visual Studio | Vim | Eclipse | Maven | Apache Tomcat | Docker | Linux | WordPress | Git | GitHub
 
 ## What I build
 - Logic-driven software projects
