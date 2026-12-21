@@ -6,13 +6,17 @@ I am the creator of [ChoraX](https://chorax.it/), a personal project where I pub
 
 ## Languages and tools
 
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,py,c,cs,php,html,css,mysql,bash,md,latex,angular" alt="Java, Python, C, C#, PHP, HTML, CSS, MySQL, Bash, Markdown, LaTeX, Angular"></a>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,py,c,cs,php,html,css,mysql,regex,bash,md,latex,angular" alt="Java, Python, C, C#, PHP, HTML, CSS, MySQL, Regex, Bash, Markdown, LaTeX, Angular"></a>
 
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=vscode,visualstudio,vim,eclipse,maven,docker,linux,wordpress,git,github" alt="Visual Studio Code, Visual Studio, Vim, Eclipse, Maven, Docker, Linux, WordPress, Git, GitHub"></a>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=vscode,visualstudio,vim,eclipse,maven,docker,apple,linux,wordpress,git,github" alt="Visual Studio Code, Visual Studio, Vim, Eclipse, Maven, Docker, macOS, Linux, WordPress, Git, GitHub"></a>
 
-- **Languages:** Java | Python | C | C# | PHP | HTML | CSS | SQL (MySQL) | Bash | Markdown | LaTeX
+- **Languages:** Java | Python | C | C# | PHP | HTML | CSS | SQL (MySQL) | Regex | Bash | Markdown | LaTeX
 - **Frameworks and technologies:** Angular | JavaFX | WPF | Jakarta Servlet | JSP
-- **Tools and platforms:** Visual Studio Code | Visual Studio | Vim | Eclipse | Maven | Apache Tomcat | Docker | Linux | WordPress | Git | GitHub
+- **Editors and IDEs:** Visual Studio Code | Visual Studio | Vim | Eclipse
+- **Build and deployment:** Maven | Apache Tomcat | Docker
+- **Operating systems:** macOS | Linux
+- **CMS:** WordPress
+- **Version control and hosting:** Git | GitHub
 
 ## What I build
 - Logic-driven software projects
