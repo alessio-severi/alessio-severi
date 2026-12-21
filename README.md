@@ -8,11 +8,11 @@ I am the creator of [ChoraX](https://chorax.it/), a personal project where I pub
 
 <img src="https://skillicons.dev/icons?i=java,py,c,cs,php,html,css,mysql,latex,angular" alt="Java, Python, C, C#, PHP, HTML, CSS, MySQL, LaTeX, Angular">
 
-<img src="https://skillicons.dev/icons?i=vscode,visualstudio,vim,eclipse,maven,git,github" alt="Visual Studio Code, Visual Studio, Vim, Eclipse, Maven, Git, GitHub">
+<img src="https://skillicons.dev/icons?i=vscode,visualstudio,vim,eclipse,maven,docker,git,github" alt="Visual Studio Code, Visual Studio, Vim, Eclipse, Maven, Docker, Git, GitHub">
 
 - **Languages:** Java | Python | C | C# | PHP | HTML | CSS | SQL (MySQL) | LaTeX
 - **Frameworks and technologies:** Angular | JavaFX | WPF | Jakarta Servlet | JSP
-- **Tools:** Visual Studio Code | Visual Studio | Vim | Eclipse | Maven | Apache Tomcat | Git | GitHub
+- **Tools:** Visual Studio Code | Visual Studio | Vim | Eclipse | Maven | Apache Tomcat | Docker | Git | GitHub
 
 ## What I build
 - Logic-driven software projects
